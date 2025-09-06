@@ -1,8 +1,8 @@
 
 {
-  "name": "Renewable_Energy_Logistics_Contract-tests",
+  "name": "Renewable_Energy_Logistics_Contract",
   "version": "1.0.0",
-  "description": "Run unit tests on this project.",
+  "description": "Smart contracts for renewable energy component logistics and installation coordination",
   "type": "module",
   "private": true,
   "scripts": {
@@ -10,7 +10,7 @@
     "test:report": "vitest run -- --coverage --costs",
     "test:watch": "chokidar \"tests/**/*.ts\" \"contracts/**/*.clar\" -c \"npm run test:report\""
   },
-  "author": "",
+  "author": "Renewable Energy Logistics Team",
   "license": "ISC",
   "dependencies": {
     "@hirosystems/clarinet-sdk": "^2.3.2",
